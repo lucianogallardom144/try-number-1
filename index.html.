@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Website</title>
+    <style>
+        /* Basic Reset & Branding */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        
+        /* Navigation */
+        nav { background: #2d3436; color: white; padding: 1rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; }
+        nav h1 { font-size: 1.2rem; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+
+        /* Hero Section */
+        header { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+        header h2 { font-size: 3rem; margin-bottom: 10px; }
+        
+        /* Main Content */
+        .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; margin-bottom: 20px; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+        /* Footer */
+        footer { text-align: center; padding: 20px; background: #f4f4f4; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>MyProject</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h2>Welcome to My Website</h2>
+        <p>Built with help from Gemini and hosted on GitHub.</p>
+    </header>
+
+    <div class="container" id="about">
+        <div class="card">
+            <h3>Project Goal</h3>
+            <p>This is a placeholder for your brilliant ideas. We can turn this into a blog, a portfolio, or even a tool dashboard.</p>
+        </div>
+        
+        <div class="card">
+            <h3>Next Steps</h3>
+            <p>Tell me what features you want to add next, and I'll generate the specific code for them!</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 My GitHub Site</p>
+    </footer>
+
+</body>
+</html>
